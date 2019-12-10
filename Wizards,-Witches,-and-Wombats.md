@@ -5,10 +5,9 @@ In a strange and mystical land, Wizards, Witches and Wombats face off in a frien
 They decide the competition will be a round-robin of head-to-head matches. Both contestants will simultaneously cast a spell – either a light spell or dark spell.
 
 Scores will calculated as follows:
-
-**If both cast light spell:** both get +15 points.
-**If both cast dark spells:** both get 0 points.
-**Light spell vs dark spell:** -5 for the one who cast light, +5 for the one who cast dark.
+* **If both cast light spell:** both get +15 points.
+* **If both cast dark spells:** both get 0 points.
+* **Light spell vs dark spell:** -5 for the one who cast light, +5 for the one who cast dark.
 
 This is a variant of the Prisoner’s Dilemma I use in talks, #HourOfCode, etc about problem solving.
 
